@@ -2,31 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- 首頁 -->
   <url>
-    <loc>https://hanyih.com.tw/</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://www.hanyih.com.tw/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <!-- 關於我們 (About) -->
   <url>
-    <loc>https://hanyih.com.tw/about</loc>
-    <lastmod>2026-10-23</lastmod>
+    <loc>https://www.hanyih.com.tw/about</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- 產品列表 (Products) -->
   <url>
-    <loc>https://hanyih.com.tw/products</loc>
-    <lastmod>2026-10-30</lastmod>
+    <loc>https://www.hanyih.com.tw/products</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <!-- 圖庫/案例展示 (Gallery) -->
   <url>
-    <loc>https://hanyih.com.tw/gallery</loc>
+    <loc>https://www.hanyih.com.tw/gallery</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -34,16 +34,16 @@
 
   <!-- 技術介紹 (Technology) -->
   <url>
-    <loc>https://hanyih.com.tw/technology</loc>
-    <lastmod>2026-11-08</lastmod>
+    <loc>https://www.hanyih.com.tw/technology</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <!-- 聯絡我們 (Contact) -->
   <url>
-    <loc>https://hanyih.com.tw/contact</loc>
-    <lastmod>2026-10-23</lastmod>
+    <loc>https://www.hanyih.com.tw/contact</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
