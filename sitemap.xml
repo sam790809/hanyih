@@ -3,7 +3,7 @@
   <!-- 首頁 -->
   <url>
     <loc>https://www.hanyih.com.tw/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -35,7 +35,7 @@
   <!-- 技術介紹 (Technology) -->
   <url>
     <loc>https://www.hanyih.com.tw/technology</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
